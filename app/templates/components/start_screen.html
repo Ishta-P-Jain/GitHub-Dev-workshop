@@ -1,25 +1,70 @@
 <div id="game-container">
-<div class="flex flex-col items-center justify-center min-h-full p-6 bg-gray-50">
-    <div class="text-center max-w-sm">
-        <h1 class="text-4xl font-bold text-gray-900 mb-2">Soc Ops</h1>
-        <p class="text-lg text-gray-600 mb-8">Social Bingo</p>
+<div class="flex flex-col items-center justify-center min-h-full px-4 py-10 bg-app">
+    <div class="w-full max-w-3xl">
+        <div class="card p-10 mb-8 border-surface shadow-soft bg-surface-strong">
+            <div class="grid gap-8 lg:grid-cols-[1fr_360px]">
+                <div class="space-y-6">
+                    <span class="feature-pill">Udupi District Mixer</span>
+                    <h1 class="text-5xl font-bold text-white leading-tight">
+                        Bring Udupi’s coastal culture to your next meetup.
+                    </h1>
+                    <p class="text-base leading-relaxed text-muted max-w-xl">
+                        A local bingo experience built for Udupi gatherings, temple circuits, Malpe beach stories, and the best dosa conversations.
+                    </p>
 
-        <div class="bg-white rounded-lg p-6 shadow-sm border border-gray-200 mb-8">
-            <h2 class="font-semibold text-gray-800 mb-3">How to play</h2>
-            <ul class="text-left text-gray-600 text-sm space-y-2">
-                <li>• Find people who match the questions</li>
-                <li>• Tap a square when you find a match</li>
-                <li>• Get 5 in a row to win!</li>
-            </ul>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="feature-pill">Beachside bonding</span>
+                        <span class="feature-pill">Temple tales</span>
+                        <span class="feature-pill">Foodie sparks</span>
+                    </div>
+
+                    <div class="card p-5 border-surface bg-app shadow-soft">
+                        <h2 class="text-lg font-semibold text-white mb-3">How to play</h2>
+                        <ul class="text-sm text-muted space-y-3">
+                            <li>• Meet people who share Udupi stories and local favorites.</li>
+                            <li>• Tap a square when a match is found.</li>
+                            <li>• Complete five connected squares to win a bingo.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <aside class="card p-6 bg-app border-surface rounded-3xl">
+                    <div class="mb-6">
+                        <p class="uppercase text-accent text-xs tracking-wide mb-3">Your Udupi board</p>
+                        <h2 class="text-2xl font-semibold text-white">Start a conversation with every square.</h2>
+                    </div>
+                    <div class="space-y-4 text-sm text-muted">
+                        <p>• Spot a fellow fan of ghee roast and neivedyam.</p>
+                        <p>• Share your favorite temple festival memory.</p>
+                        <p>• Trade local hangout recommendations from district roads to beach shacks.</p>
+                    </div>
+                    <div class="mt-8">
+                        <button
+                            hx-post="/start"
+                            hx-target="#game-container"
+                            hx-swap="outerHTML"
+                            class="w-full btn-primary">
+                            Start Game
+                        </button>
+                    </div>
+                </aside>
+            </div>
         </div>
 
-        <button
-            hx-post="/start"
-            hx-target="#game-container"
-            hx-swap="outerHTML"
-            class="w-full bg-accent text-white font-semibold py-4 px-8 rounded-lg text-lg active:bg-accent-light transition-colors">
-            Start Game
-        </button>
+        <div class="grid gap-4 sm:grid-cols-3">
+            <div class="panel p-5">
+                <h3 class="text-sm font-semibold text-white mb-2">Built for Udupi</h3>
+                <p class="text-sm text-muted">Perfect for district gatherings, community mixers, and local celebration events.</p>
+            </div>
+            <div class="panel p-5">
+                <h3 class="text-sm font-semibold text-white mb-2">Meaningful prompts</h3>
+                <p class="text-sm text-muted">Crafted around Udupi culture, food, travel, and shared memories.</p>
+            </div>
+            <div class="panel p-5">
+                <h3 class="text-sm font-semibold text-white mb-2">Easy to start</h3>
+                <p class="text-sm text-muted">Play instantly with any meetup group and spark new connections.</p>
+            </div>
+        </div>
     </div>
 </div>
 </div>

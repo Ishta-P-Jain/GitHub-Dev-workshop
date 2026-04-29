@@ -1,33 +1,36 @@
 <div id="game-container">
-<div class="flex flex-col min-h-full bg-gray-50">
-    <!-- Header -->
-    <header class="flex items-center justify-between p-3 bg-white border-b border-gray-200">
+<div class="flex flex-col min-h-full bg-app">
+    <header class="flex items-center justify-between px-4 py-4 border-b border-surface bg-surface">
         <button
             hx-post="/reset"
             hx-target="#game-container"
             hx-swap="outerHTML"
-            class="text-gray-500 text-sm px-3 py-1.5 rounded active:bg-gray-100">
+            class="btn-secondary text-sm text-muted">
             ← Back
         </button>
-        <h1 class="font-bold text-gray-900">Soc Ops</h1>
+        <div class="text-center">
+            <p class="uppercase tracking-wide text-accent text-xs">Soc Ops</p>
+            <h1 class="font-semibold text-white">Social Bingo</h1>
+        </div>
         <div class="w-16"></div>
     </header>
 
-    <!-- Instructions -->
-    <p class="text-center text-gray-500 text-sm py-2 px-4">
-        Tap a square when you find someone who matches it.
-    </p>
+    <div class="px-4 py-4">
+        <p class="text-center text-sm text-muted">
+            Tap a square when someone shares a Udupi moment. Build your bingo line and keep the conversation flowing.
+        </p>
+    </div>
 
-    <!-- Bingo indicator -->
     {% if session.has_bingo %}
-    <div class="bg-amber-100 text-amber-800 text-center py-2 font-semibold text-sm">
-        🎉 BINGO! You got a line!
+    <div class="mx-4 mb-4 rounded-2xl border border-amber-500/30 bg-amber-500/10 text-amber-100 text-center py-3 font-semibold">
+        🎉 Udupi Bingo! You connected a local story line.
     </div>
     {% endif %}
 
-    <!-- Board -->
-    <div class="flex-1 flex items-center justify-center p-3">
-        {% include "components/bingo_board.html" %}
+    <div class="flex-1 flex items-center justify-center px-4 pb-6">
+        <div class="w-full max-w-md card p-5 shadow-glow">
+            {% include "components/bingo_board.html" %}
+        </div>
     </div>
 </div>
 
